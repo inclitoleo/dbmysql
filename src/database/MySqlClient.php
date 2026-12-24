@@ -19,7 +19,7 @@ use Throwable;
  *
  * @deprecated Use Inclitoleo\Mysql\Connection\ConnectionManager and Inclitoleo\Mysql\Query\QueryBuilder instead.
  * @name MySqlClient
- * @author LeoCosta (Inclitoleo) <inclitoleo@yandex.com>
+ * @author LeoCosta (Inclitoleo) <baziliskb8@gmail.com>
  * @copyright Copyright (c) 2022
  * @created 2011-02-15 22:04
  * @revision 2026-09-14
