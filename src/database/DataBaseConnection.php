@@ -11,7 +11,7 @@ use Inclitoleo\Mysql\Connection\SslConfig;
  * @file ModelDataBase.php
  * Library responsible for DB connection control and manipulation
  * @name DataBaseConnection
- * @author LeoCosta (Inclitoleo) <inclitoleo@yandex.com>
+ * @author LeoCosta (Inclitoleo) <baziliskb8@gmail.com>
  * @copyright Copyright (c) 2022
  * @created 2011-02-15 22:04
  * @revision 2026-09-14
